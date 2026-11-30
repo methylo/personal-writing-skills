@@ -87,3 +87,7 @@ Team·Enterprise 요금제는 관리자가 스킬 기능을 켜야 등록할 수
 CC BY-NC 4.0 — 출처를 밝히면 비상업적 목적으로 공유·수정할 수 있습니다. [LICENSE](./LICENSE) 참고.
 
 © 2026 HONGS LAB (홍순성)
+
+---
+
+**다른 스킬 보기**: 홍작가가 배포한 스킬 전체 목록은 [github.com/methylo](https://github.com/methylo)에 있습니다.
